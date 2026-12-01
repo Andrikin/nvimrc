@@ -113,8 +113,8 @@ command('Pandoc',
             md = vim.fn.expand('%')
             doc = md:gsub('%.md$', '.docx')
         else
-            md = opts.args:match("^['](.-%.md)[' ]+")
-            doc = opts.args:match("%.md['%s]+(.-%.docx)$")
+            md = opts.args:match('^["](.-%.md)[" ]+')
+            doc = opts.args:match('%.md["%s]+(.-%.docx)$')
         end
         if not md or not doc then
             vim.print('pandoc: não foram encontrados parâmetros. Abortando.')
@@ -130,9 +130,7 @@ command('Pandoc',
             'markdown',
             '-t',
             'docx',
-            '--resource-path=' .. vim.env.PANDOC_DATA_DIRS,
-            '--reference-doc=carta.docx',
-            '--template=modelo.openxml',
+            '--template=ci.openxml',
             '-o',
             doc,
             md,
@@ -145,9 +143,9 @@ command('Pandoc',
             end
             if vim.uv.fs_stat(doc) then
                 vim.print('pandoc: conversão concluída!')
-                vim.open(doc)
+                vim.ui.open(doc)
             end
         end)
-    end, { nargs = "+", complete = 'file' }
+    end, { nargs = "?", complete = 'file' }
 )
 
