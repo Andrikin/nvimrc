@@ -425,11 +425,15 @@ vnoremap <a-j> :<c-u>'<,'>m'>+2<cr>gv
 cnoremap <a-n> <left>
 cnoremap <a-p> <right>
 cnoremap <a-b> <s-left>
+cnoremap <c-a-b> <s-left>
 cnoremap <a-f> <s-right>
+cnoremap <c-a-f> <s-right>
 inoremap <a-n> <left>
 inoremap <a-p> <right>
 inoremap <a-b> <s-left>
+inoremap <c-a-b> <s-left>
 inoremap <a-f> <s-right>
+inoremap <c-a-f> <s-right>
 
 " for buffers
 nnoremap <silent> ]b <cmd>bnext<cr>
