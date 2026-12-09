@@ -422,14 +422,14 @@ inoremap <a-j> <c-o>:<c-u>m.+1<cr>
 vnoremap <a-k> :<c-u>'<,'>m'<-2<cr>gv
 vnoremap <a-j> :<c-u>'<,'>m'>+2<cr>gv
 " CURSOR: Emacs like
-cnoremap <a-n> <left>
-cnoremap <a-p> <right>
+cnoremap <a-n> <right>
+cnoremap <a-p> <left>
 cnoremap <a-b> <s-left>
 cnoremap <c-a-b> <s-left>
 cnoremap <a-f> <s-right>
 cnoremap <c-a-f> <s-right>
-inoremap <a-n> <left>
-inoremap <a-p> <right>
+inoremap <a-n> <right>
+inoremap <a-p> <left>
 inoremap <a-b> <s-left>
 inoremap <c-a-b> <s-left>
 inoremap <a-f> <s-right>
